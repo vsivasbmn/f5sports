@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Allow skipping pre-commit checks by setting SKIP_PRECOMMIT=1
+if [ "${SKIP_PRECOMMIT:-}" = "1" ]; then
+  echo "⚠️ SKIP_PRECOMMIT=1 set — skipping pre-commit checks"
+  exit 0
+fi
+
+echo "🔍 Running pre-commit checks: lint + build (web & api)"
+
+# Lint web
+echo "→ Linting web"
+npm --workspace=@f5sports/web run lint
+
+# Build web (ensures no build-time TypeScript errors)
+echo "→ Building web"
+npm --workspace=@f5sports/web run build --if-present
+
+# Lint api
+echo "→ Linting api"
+npm --workspace=@f5sports/api run lint --if-present
+
+# Build api
+echo "→ Building api"
+npm --workspace=@f5sports/api run build --if-present
+
+echo "✅ Pre-commit checks passed"
+exit 0
