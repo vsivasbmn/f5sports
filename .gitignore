@@ -1,0 +1,113 @@
+# Node modules
+node_modules/
+
+# macOS and system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Expo / React Native
+.expo/
+.expo-shared/
+
+# Next.js build output
+.next/
+.out/
+.next-cache/
+
+# Build and distribution folders
+dist/
+build/
+out/
+# Ignore only root-level lib build output; allow source libs under packages/apps
+/lib/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Cache and temp
+.cache/
+.temp/
+.pnp/
+.pnp.js
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+.env.test
+.env.production
+
+# Firebase / Google service account files and generated credentials
+*.serviceAccount.json
+FIREBASE_SERVICE_ACCOUNT
+google-services.json
+GoogleService-Info.plist
+*.credentials.json
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Testing caches
+jest-static-coverage/
+jest-cache/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+.vscode-test/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Editor temp files
+*~
+*.swp
+.project
+
+# OS-specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Yarn / pnpm / lock files
+# (Do NOT ignore package-lock.json unless intentionally; we keep locks committed.)
+
+# Storybook
+.out-storybook/
+.storybook-build/
+
+# Monorepo tool caches
+.turbo/
+.cache/turborepo/
+
+# Expo / EAS
+.eas/
+
+# Android / iOS build artifacts (if native code added)
+android/
+ios/Pods/
+ios/build/
+android/build/
+
+# Generated docs
+docs/.vuepress/dist/
+
+# Misc
+*.pem
+*.key
+*.p12
+
+# Include any additional local overrides below (do not commit secrets)
+# Example: .env.local
+.env.local.secret

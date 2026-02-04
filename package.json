@@ -1,0 +1,21 @@
+{
+  "name": "f5sports",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "check-workspace": "node scripts/ensure-root.js",
+    "dev:web": "npm --workspace=@f5sports/web run dev",
+    "dev:mobile": "npm --workspace=@f5sports/mobile run start",
+    "dev:api": "npm --workspace=@f5sports/api run start",
+    "bootstrap": "npm install",
+    "lint": "echo \"Add lint scripts\"",
+    "test": "echo \"Add test scripts\""
+  },
+  "dependencies": {
+    "@nestjs/platform-express": "^11.1.13"
+  }
+}

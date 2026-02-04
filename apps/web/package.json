@@ -1,0 +1,23 @@
+{
+  "name": "@f5sports/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "node ../../scripts/ensure-root.js",
+    "prestart": "node ../../scripts/ensure-root.js",
+    "dev": "NEXT_IGNORE_INCORRECT_LOCKFILE=1 next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@next/swc-darwin-arm64": "^14.2.33",
+    "firebase": "^9.23.0",
+    "next": "^14.2.35",
+    "react": "18",
+    "react-dom": "18"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.10"
+  }
+}
